@@ -1487,6 +1487,25 @@ h1, h2, h3, h4 {
   margin-bottom: 24px;
 }
 
+.realty-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.aci-logo-badge {
+  width: 180px;
+  background: #ffffff;
+  padding: 12px 18px;
+}
+
+.aci-watermark {
+  width: 78px;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 6px 8px;
+}
+
 .service-tags {
   display: flex;
   flex-wrap: wrap;
@@ -1794,6 +1813,7 @@ h1, h2, h3, h4 {
   .cap-tabs,
   .approach-grid,
   .policies-grid,
+  .realty-grid,
   .verticals-grid,
   .charter-features,
   .pillars-grid,

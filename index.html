@@ -24,6 +24,23 @@
 
         <div class="nav-dropdown">
           <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">
+            ACI Realty
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#aci-realty" class="dropdown-item">
+              <span class="dropdown-title">Residential Projects</span>
+              <span class="dropdown-desc">Modern housing, redevelopment &amp; SRA projects</span>
+            </a>
+            <a href="#aci-realty" class="dropdown-item">
+              <span class="dropdown-title">Commercial Projects</span>
+              <span class="dropdown-desc">Commercial developments &amp; construction contracts</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">
             Aeronyx Infra
             <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
           </button>
@@ -125,12 +142,12 @@
 
           <div class="hero-stats">
             <div class="stat-item">
-              <span class="stat-value">02</span>
-              <span class="stat-label">Core Divisions</span>
+              <span class="stat-value">03</span>
+              <span class="stat-label">Core Verticals</span>
             </div>
             <div class="stat-item">
-              <span class="stat-value">04</span>
-              <span class="stat-label">Specialized Verticals</span>
+              <span class="stat-value">1982</span>
+              <span class="stat-label">ACI Heritage</span>
             </div>
             <div class="stat-item">
               <span class="stat-value">24/7</span>
@@ -143,6 +160,19 @@
           <div class="hero-logo-frame">
             <img src="assets/logo-aeronyx.jpg" alt="AERONYX Brand Emblem" />
           </div>
+
+          <a href="#aci-realty" class="division-quick-card">
+            <div class="quick-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
+              </svg>
+            </div>
+            <div class="quick-text">
+              <h3>ACI REALTY</h3>
+              <p>Real Estate Division • Residential &amp; Commercial</p>
+            </div>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
 
           <a href="#infra" class="division-quick-card">
             <div class="quick-icon">
@@ -745,18 +775,55 @@
       </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="section section-white" id="services">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Services</span>
-          <h2 class="section-title">Real Estate &amp; Development Services</h2>
+    <!-- ACI Realty / Services Section -->
+    <section class="section section-white" id="aci-realty">
+      <div class="container" id="services">
+        <div class="division-banner">
+          <div class="division-banner-text">
+            <span class="section-tag">ACI Infocom Limited • Real Estate Division</span>
+            <h2 class="section-title">ACI REALTY — Real Estate &amp; Development Services</h2>
+          </div>
+          <div class="division-logo-badge aci-logo-badge">
+            <img src="assets/logo-aci.png" alt="ACI Realty — ACI Infocom Limited Logo" />
+          </div>
         </div>
 
         <div class="services-box">
           <p class="services-lead">
             Presently, the company is focusing on the opportunities in the Real Estate Sector and to establish its brand in the Real Estate sector. The Company is targeting medium – small size projects, both in residential and commercial sector, redevelopment projects, SRA projects, construction contracts and development projects.
           </p>
+
+          <div class="realty-grid">
+            <article class="vertical-card">
+              <div class="vertical-img">
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80" alt="ACI Realty Residential Projects" loading="lazy" />
+                <span class="vertical-tag">ACI REALTY • RESIDENTIAL</span>
+                <div class="logo-watermark aci-watermark">
+                  <img src="assets/logo-aci.png" alt="ACI Realty" />
+                </div>
+              </div>
+              <div class="vertical-body">
+                <h3>Residential Projects</h3>
+                <p>Modern medium and small-scale residential developments, urban redevelopment initiatives, and SRA housing projects built for lasting value.</p>
+                <a href="#contact" class="text-link" data-preselect="ACI Realty - Residential & Commercial">Enquire About Residential →</a>
+              </div>
+            </article>
+
+            <article class="vertical-card">
+              <div class="vertical-img">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="ACI Realty Commercial Projects" loading="lazy" />
+                <span class="vertical-tag tag-navy">ACI REALTY • COMMERCIAL</span>
+                <div class="logo-watermark aci-watermark">
+                  <img src="assets/logo-aci.png" alt="ACI Realty" />
+                </div>
+              </div>
+              <div class="vertical-body">
+                <h3>Commercial Projects</h3>
+                <p>Strategic commercial spaces, turnkey construction contracts, and integrated development projects tailored for growing enterprises.</p>
+                <a href="#contact" class="text-link" data-preselect="ACI Realty - Residential & Commercial">Enquire About Commercial →</a>
+              </div>
+            </article>
+          </div>
 
           <div class="service-tags">
             <span>Residential Projects</span>
@@ -863,6 +930,7 @@
           <div class="form-group">
             <label for="division">Select Division / Service</label>
             <select id="division" name="division" required>
+              <option value="ACI Realty - Residential & Commercial">ACI Realty — Residential &amp; Commercial Projects</option>
               <option value="Aeronyx Infra - Solar Panels">Aeronyx Infra — Solar Panel Solutions</option>
               <option value="Aero - Hawker 800XP Charter">Aero — Hawker 800XP Private Charter</option>
               <option value="Aero - Cargo Airlines">Aero — Cargo Airlines</option>
