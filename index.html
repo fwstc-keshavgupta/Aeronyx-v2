@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AERONYX | Beyond Flight. Beyond Limits.</title>
+  <meta name="description" content="AERONYX unites clean solar energy infrastructure with precision aerospace charter, cargo airlines, and defense manufacturing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Aeronyx Home">
+        <img src="assets/logo-aeronyx.jpg" alt="AERONYX Logo" class="brand-logo" />
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">
+            Aeronyx Infra
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#infra" class="dropdown-item">
+              <span class="dropdown-title">Solar Panel Solutions</span>
+              <span class="dropdown-desc">Utility-scale &amp; commercial solar energy</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">
+            Aero Defense
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <div class="dropdown-group-label">AERO</div>
+            <a href="#charter" class="dropdown-item">
+              <span class="dropdown-title">Charter Service — Hawker 800XP</span>
+              <span class="dropdown-desc">Private executive jet (VT-NIS • 08 Seats)</span>
+            </a>
+            <a href="#cargo" class="dropdown-item">
+              <span class="dropdown-title">Cargo Airlines</span>
+              <span class="dropdown-desc">Dedicated domestic &amp; international air freight</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-group-label">DEFENCE</div>
+            <a href="#defence" class="dropdown-item">
+              <span class="dropdown-title">Gun Manufacturing</span>
+              <span class="dropdown-desc">Precision defense engineering &amp; systems</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact Us</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="pill-dot"></span>
+            Beyond Flight. Beyond Limits.
+          </div>
+          <h1 class="hero-title">
+            Powering Infrastructure.<br />
+            <span class="text-gradient">Commanding the Skies.</span>
+          </h1>
+          <p class="hero-subtitle">
+            <strong>AERONYX</strong> unites clean solar energy infrastructure with precision aerospace and defense operations—delivering utility-grade solar solutions, executive Hawker 800XP charter aviation, air cargo logistics, and defense manufacturing.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#infra" class="btn btn-primary">
+              Explore Our Divisions
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#charter" class="btn btn-outline-light">Book Hawker 800XP</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">02</span>
+              <span class="stat-label">Core Divisions</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">04</span>
+              <span class="stat-label">Specialized Verticals</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">24/7</span>
+              <span class="stat-label">Mission Readiness</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-panel">
+          <div class="hero-logo-frame">
+            <img src="assets/logo-aeronyx.jpg" alt="AERONYX Brand Emblem" />
+          </div>
+
+          <a href="#infra" class="division-quick-card">
+            <div class="quick-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+            </div>
+            <div class="quick-text">
+              <h3>AERONYX INFRA</h3>
+              <p>Solar Panel Solutions</p>
+            </div>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#aero-defense" class="division-quick-card">
+            <div class="quick-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>
+              </svg>
+            </div>
+            <div class="quick-text">
+              <h3>AERO DEFENSE</h3>
+              <p>Charter • Cargo • Gun Manufacturing</p>
+            </div>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Division 1: AERONYX INFRA (Solar Panel) -->
+    <section class="section section-ice" id="infra">
+      <div class="container">
+        <div class="division-banner">
+          <div class="division-banner-text">
+            <span class="section-tag">Division 01 • Clean Energy</span>
+            <h2 class="section-title">AERONYX INFRA — Solar Panel Solutions</h2>
+            <p class="section-subtitle">
+              Engineering high-efficiency solar power systems for industrial facilities, commercial campuses, and utility-scale clean energy grids.
+            </p>
+          </div>
+          <div class="division-logo-badge">
+            <img src="assets/logo-infra.jpg" alt="AERONYX INFRA Logo" />
+          </div>
+        </div>
+
+        <div class="solar-grid">
+          <article class="media-card solar-featured">
+            <div class="media-img-wrap">
+              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Utility-scale solar panel array" loading="lazy" />
+              <div class="logo-watermark">
+                <img src="assets/logo-infra.jpg" alt="Aeronyx Infra" />
+              </div>
+            </div>
+            <div class="media-card-body">
+              <span class="card-badge">Utility-Scale Solar</span>
+              <h3>Grid-Connected Solar Farms</h3>
+              <p>High-yield photovoltaic arrays engineered for maximum solar irradiance capture, long-term durability, and seamless grid integration.</p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-img-wrap">
+              <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=80" alt="Commercial rooftop solar panels" loading="lazy" />
+              <div class="logo-watermark">
+                <img src="assets/logo-infra.jpg" alt="Aeronyx Infra" />
+              </div>
+            </div>
+            <div class="media-card-body">
+              <span class="card-badge">Commercial &amp; Industrial</span>
+              <h3>Rooftop &amp; Captive Solar Plants</h3>
+              <p>Turnkey EPC solar installations designed to slash industrial energy costs and accelerate net-zero sustainability targets.</p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-img-wrap">
+              <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=80" alt="High-efficiency monocrystalline solar panels" loading="lazy" />
+              <div class="logo-watermark">
+                <img src="assets/logo-infra.jpg" alt="Aeronyx Infra" />
+              </div>
+            </div>
+            <div class="media-card-body">
+              <span class="card-badge">Smart Monitoring</span>
+              <h3>High-Efficiency PV Modules</h3>
+              <p>Next-generation monocrystalline panels backed by real-time telemetry, predictive maintenance, and 25-year performance assurance.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- 01 / SOLUTIONS -->
+        <div class="solar-subsection">
+          <span class="solar-step-label">01 / SOLUTIONS</span>
+          <h3 class="solar-sub-title">Energy for every ambition.</h3>
+          <div class="solar-4col-grid">
+            <div class="solar-info-card">
+              <span class="solar-card-kicker">01 — Residential</span>
+              <h4>Power your home</h4>
+              <p>Rooftop solar planning for households and residential communities.</p>
+            </div>
+            <div class="solar-info-card">
+              <span class="solar-card-kicker">02 — Commercial</span>
+              <h4>Power your business</h4>
+              <p>Explore rooftop and ground-mounted systems for offices and commercial facilities.</p>
+            </div>
+            <div class="solar-info-card">
+              <span class="solar-card-kicker">03 — Industrial</span>
+              <h4>Power your operations</h4>
+              <p>Solar project enquiries for factories, warehouses and industrial campuses.</p>
+            </div>
+            <div class="solar-info-card">
+              <span class="solar-card-kicker">04 — Utility</span>
+              <h4>Power at scale</h4>
+              <p>Explore large-scale solar infrastructure and project partnerships.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02 / TECHNOLOGY -->
+        <div class="solar-subsection">
+          <span class="solar-step-label">02 / TECHNOLOGY</span>
+          <h3 class="solar-sub-title">Explore solar technologies.</h3>
+          <div class="solar-4col-grid">
+            <div class="solar-info-card">
+              <h4>Mono PERC</h4>
+              <p>Established crystalline silicon technology.</p>
+            </div>
+            <div class="solar-info-card">
+              <h4>TOPCon</h4>
+              <p>Advanced passivated contact cell technology.</p>
+            </div>
+            <div class="solar-info-card">
+              <h4>HJT</h4>
+              <p>Heterojunction cell technology.</p>
+            </div>
+            <div class="solar-info-card">
+              <h4>Bifacial modules</h4>
+              <p>Designed to capture light from both sides.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 / SOLAR ESTIMATOR -->
+        <div class="solar-estimator-box" id="solar-estimator">
+          <span class="solar-step-label">03 / SOLAR ESTIMATOR</span>
+          <h3 class="solar-sub-title">What could solar save you?</h3>
+
+          <div class="estimator-inputs">
+            <div class="est-input-card">
+              <label for="monthlyBill">Monthly electricity bill (₹)</label>
+              <input type="number" id="monthlyBill" value="5000" min="100" step="100" />
+            </div>
+            <div class="est-input-card">
+              <label for="tariffRate">Electricity tariff (₹/kWh)</label>
+              <input type="number" id="tariffRate" value="8" min="1" step="0.5" />
+            </div>
+            <div class="est-input-card">
+              <label for="dailyGen">Daily generation (kWh/kWp)</label>
+              <input type="number" id="dailyGen" value="4" min="1" max="8" step="0.1" />
+            </div>
+            <div class="est-input-card">
+              <label for="installedCost">Installed cost (₹/kWp)</label>
+              <input type="number" id="installedCost" value="55000" min="10000" step="1000" />
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary" id="calcSolarBtn">Calculate estimate</button>
+
+          <div class="estimator-results">
+            <div class="est-result-card">
+              <span>Suggested capacity</span>
+              <strong id="resCapacity">5.14 kWp</strong>
+            </div>
+            <div class="est-result-card">
+              <span>Annual savings</span>
+              <strong id="resSavings">₹60,000</strong>
+            </div>
+            <div class="est-result-card">
+              <span>Estimated investment</span>
+              <strong id="resInvestment">₹2,82,534</strong>
+            </div>
+            <div class="est-result-card">
+              <span>Simple payback</span>
+              <strong id="resPayback">4.7 years</strong>
+            </div>
+          </div>
+
+          <p class="estimator-note">
+            Illustrative estimate assuming full consumption offset, 365 days of generation, no subsidy, financing, degradation or maintenance costs. Actual results depend on location, shading, tariffs and system design.
+          </p>
+        </div>
+
+        <!-- 04 / PROJECT JOURNEY -->
+        <div class="solar-subsection">
+          <span class="solar-step-label">04 / PROJECT JOURNEY</span>
+          <h3 class="solar-sub-title">From assessment to energy.</h3>
+          <div class="solar-4col-grid">
+            <div class="solar-step-card">01 / Requirement assessment</div>
+            <div class="solar-step-card">02 / Site survey &amp; design</div>
+            <div class="solar-step-card">03 / Commercial proposal</div>
+            <div class="solar-step-card">04 / Installation &amp; support planning</div>
+          </div>
+        </div>
+
+        <!-- 05 / PARTNERSHIPS -->
+        <div class="solar-partnership-cta">
+          <span class="solar-step-label">05 / PARTNERSHIPS</span>
+          <h3 class="solar-sub-title">Build a cleaner future together.</h3>
+          <p>For project development, distribution, EPC and technology partnerships, connect with our team.</p>
+          <a href="#contact" class="btn btn-primary" data-preselect="Aeronyx Infra - Solar Panels">Become a partner / Get a quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Division 2: AERO DEFENSE -->
+    <section class="section section-white" id="aero-defense">
+      <div class="container">
+        <div class="division-banner">
+          <div class="division-banner-text">
+            <span class="section-tag">Division 02 • Aerospace &amp; Defense</span>
+            <h2 class="section-title">AERONYX AERO DEFENCE</h2>
+            <p class="section-subtitle">
+              Precision aviation and sovereign defense manufacturing—spanning executive private jet charters, air cargo airlines, and advanced gun manufacturing.
+            </p>
+          </div>
+          <div class="division-logo-badge">
+            <img src="assets/logo-aero-defence.jpg" alt="AERONYX AERO DEFENCE Logo" />
+          </div>
+        </div>
+
+        <!-- Aero Defence Interactive Capabilities & Radar Showcase -->
+        <div class="aero-capabilities-panel" id="aero-capabilities">
+          <div class="aero-cap-top">
+            <div class="aero-cap-hero">
+              <span class="aero-cap-kicker">AERONYX AERO DEFENCE / AEROSPACE &amp; ENGINEERING</span>
+              <h3>
+                Engineering ambition.<br />
+                <span>Beyond boundaries.</span>
+              </h3>
+              <p>Explore our vision for integrated aviation and defence manufacturing.</p>
+              <div class="aero-cap-actions">
+                <a href="#defence" class="btn btn-cyan">Explore capabilities</a>
+                <a href="#contact" class="btn btn-outline-light" data-preselect="Defence - Gun Manufacturing">Partner with us</a>
+              </div>
+            </div>
+            <div class="radar-visual" aria-hidden="true">
+              <div class="radar-ring r1"></div>
+              <div class="radar-ring r2"></div>
+              <div class="radar-ring r3"></div>
+              <div class="radar-ring r4"></div>
+              <div class="radar-sweep"></div>
+            </div>
+          </div>
+
+          <!-- 3-Tab Switcher -->
+          <div class="cap-tabs" role="tablist" aria-label="Aero Defence Capabilities">
+            <button type="button" class="cap-tab active" role="tab" aria-selected="true" data-cap="defence-mfg">01 / Defence manufacturing</button>
+            <button type="button" class="cap-tab" role="tab" aria-selected="false" data-cap="private-av">02 / Private aviation</button>
+            <button type="button" class="cap-tab" role="tab" aria-selected="false" data-cap="cargo-av">03 / Cargo aviation</button>
+          </div>
+
+          <!-- Tab Panels -->
+          <div class="cap-panel active" id="cap-defence-mfg" role="tabpanel">
+            <span class="cap-panel-kicker">CAPABILITY ROADMAP</span>
+            <h4>Precision engineering</h4>
+            <p>Explore proposed aerospace component manufacturing, industrial engineering and quality assurance partnerships.</p>
+            <a href="#contact" class="btn btn-outline-light" data-preselect="Defence - Gun Manufacturing">Discuss your requirements</a>
+          </div>
+
+          <div class="cap-panel" id="cap-private-av" role="tabpanel">
+            <span class="cap-panel-kicker">EXECUTIVE AVIATION</span>
+            <h4>Hawker 800XP</h4>
+            <p>Private charter enquiries for business and personal travel, subject to availability and approvals.</p>
+            <a href="#charter" class="btn btn-cyan">Explore aircraft</a>
+          </div>
+
+          <div class="cap-panel" id="cap-cargo-av" role="tabpanel">
+            <span class="cap-panel-kicker">AIR LOGISTICS</span>
+            <h4>Connecting markets</h4>
+            <p>Enquire about proposed cargo charter and air logistics solutions. Routes and capacity are subject to confirmation.</p>
+            <a href="#contact" class="btn btn-cyan" data-preselect="Aero - Cargo Airlines">Request cargo enquiry</a>
+          </div>
+
+          <!-- Our Proposed Approach -->
+          <div class="approach-block">
+            <span class="approach-kicker">OUR PROPOSED APPROACH</span>
+            <div class="approach-grid">
+              <div class="approach-card">
+                <span class="approach-num">01</span>
+                <h5>Engineering</h5>
+                <p>Requirements assessment and technical collaboration.</p>
+              </div>
+              <div class="approach-card">
+                <span class="approach-num">02</span>
+                <h5>Manufacturing</h5>
+                <p>Precision production and supplier development.</p>
+              </div>
+              <div class="approach-card">
+                <span class="approach-num">03</span>
+                <h5>Quality &amp; compliance</h5>
+                <p>Focus on traceability, applicable standards and documented verification.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship Highlight: Hawker 800XP Charter Service -->
+        <div class="charter-showcase" id="charter">
+          <div class="charter-info">
+            <div class="charter-pill">AERO • PRIVATE CHARTER SERVICE</div>
+            <h3>Hawker 800XP <span class="reg-badge">VT-NIS</span></h3>
+            <p class="charter-lead">
+              Experience executive aviation without compromise. Our flagship <strong>Hawker 800XP</strong> delivers non-stop comfort, flexible routing, and 24/7 dispatch across India and international destinations.
+            </p>
+
+            <div class="charter-features">
+              <div class="feature-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <div>
+                  <strong>08 Seats</strong>
+                  <span>Executive Cabin</span>
+                </div>
+              </div>
+              <div class="feature-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <div>
+                  <strong>India &amp; Global</strong>
+                  <span>Flexible Routing</span>
+                </div>
+              </div>
+              <div class="feature-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <div>
+                  <strong>Safe &amp; Reliable</strong>
+                  <span>Corporate Charter</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="charter-actions">
+              <a href="#contact" class="btn btn-primary" data-preselect="Aero - Hawker 800XP Charter">Book Hawker 800XP</a>
+              <div class="poster-switcher" role="group" aria-label="Switch aircraft view">
+                <button type="button" class="switch-btn active" data-poster="assets/hawker-800xp-day.jpg">Day View</button>
+                <button type="button" class="switch-btn" data-poster="assets/hawker-800xp-sunset.jpg">Sunset View</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="charter-visual">
+            <img id="charterPosterImg" src="assets/hawker-800xp-day.jpg" alt="AERONYX Hawker 800XP Private Charter Services VT-NIS" />
+          </div>
+        </div>
+
+        <!-- Two-Column Verticals: Cargo Airlines & Gun Manufacturing -->
+        <div class="verticals-grid">
+          <article class="vertical-card" id="cargo">
+            <div class="vertical-img">
+              <img src="https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&w=1000&q=80" alt="Aeronyx Cargo Airlines freight aircraft" loading="lazy" />
+              <span class="vertical-tag">AERO • LOGISTICS</span>
+            </div>
+            <div class="vertical-body">
+              <h3>Cargo Airlines</h3>
+              <p>
+                High-reliability air freight operations connecting major commercial hubs with time-critical logistics, heavy payload capacity, and end-to-end cargo security.
+              </p>
+              <ul class="vertical-list">
+                <li>Dedicated domestic &amp; international freight corridors</li>
+                <li>Time-critical &amp; high-value payload handling</li>
+                <li>24/7 flight operations &amp; real-time shipment tracking</li>
+              </ul>
+              <a href="#contact" class="text-link" data-preselect="Aero - Cargo Airlines">Inquire About Cargo →</a>
+            </div>
+          </article>
+
+          <article class="vertical-card" id="defence-overview">
+            <div class="vertical-img">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80" alt="Aeronyx Defence precision manufacturing" loading="lazy" />
+              <span class="vertical-tag tag-navy">DEFENCE • MANUFACTURING</span>
+            </div>
+            <div class="vertical-body">
+              <h3>Gun Manufacturing</h3>
+              <p>
+                Integrated OEM designing, developing, and serial-producing indigenous small arms and precision weapon systems in-house—from concept through qualification.
+              </p>
+              <ul class="vertical-list">
+                <li>CNC precision machining &amp; ballistic quality testing</li>
+                <li>Assault, sniper, DMR, SMG &amp; handgun platforms</li>
+                <li>Compliant with national defense procurement standards</li>
+              </ul>
+              <a href="#defence" class="text-link">Explore Small Arms Platforms →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dedicated SSS-Defence-Inspired Gun Manufacturing Showcase -->
+        <div class="defence-showcase" id="defence">
+          <div class="defence-header">
+            <div>
+              <span class="defence-kicker">DEFENCE • INDIGENOUS SMALL ARMS OEM</span>
+              <h3>Tested. Proven. Deployed.</h3>
+              <p class="defence-lead">
+                AERONYX Defence designs, develops, and serial-produces precision small arms and weapon systems in-house—delivering mission-ready platforms for armed forces, special operations, and homeland security.
+              </p>
+            </div>
+            <div class="defence-metrics">
+              <div class="d-metric">
+                <strong>In-House OEM</strong>
+                <span>Design to serial production</span>
+              </div>
+              <div class="d-metric">
+                <strong>5 Categories</strong>
+                <span>Assault, Sniper, DMR, SMG &amp; Handgun</span>
+              </div>
+              <div class="d-metric">
+                <strong>NATO Spec</strong>
+                <span>Ballistic &amp; military qualification</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Platform Category Filter -->
+          <div class="defence-filters" role="group" aria-label="Filter small arms categories">
+            <button type="button" class="d-filter-btn active" data-cat="all">All Platforms</button>
+            <button type="button" class="d-filter-btn" data-cat="assault">Assault Rifles</button>
+            <button type="button" class="d-filter-btn" data-cat="sniper">Sniper Rifles</button>
+            <button type="button" class="d-filter-btn" data-cat="precision">Precision / DMR</button>
+            <button type="button" class="d-filter-btn" data-cat="smg">SMGs</button>
+            <button type="button" class="d-filter-btn" data-cat="handgun">Handguns</button>
+          </div>
+
+          <!-- Small Arms Platform Grid -->
+          <div class="platform-grid" id="platformGrid">
+            <div class="platform-card" data-category="assault">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M18 44h28l8-6h92l6 4h66v5h-66l-4 5h-22l-6 18h-12l5-18H84l-6 16H66l5-16H54l-8 8H18V44z" fill="rgba(255,255,255,0.9)"/>
+                  <rect x="74" y="31" width="44" height="6" rx="2" fill="#00C2FF"/>
+                  <rect x="218" y="42" width="22" height="5" rx="1.5" fill="#00C2FF"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Assault Rifle</span>
+              <h4>AX-72 AR</h4>
+              <p>Modular 5.56×45 / 7.62×51 tactical assault platform with free-floating barrel and ambidextrous controls.</p>
+              <span class="platform-cal">5.56×45 NATO</span>
+            </div>
+            <div class="platform-card" data-category="assault">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M28 45h24l7-6h78l5 4h52v5h-52l-4 5h-18l-5 17h-11l4-17H86l-5 15H70l4-15H59l-7 7H28V45z" fill="rgba(255,255,255,0.9)"/>
+                  <rect x="78" y="32" width="32" height="6" rx="2" fill="#00C2FF"/>
+                  <rect x="194" y="42" width="20" height="6" rx="1.5" fill="#00C2FF"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Assault Rifle</span>
+              <h4>AX-72 Carbine</h4>
+              <p>Compact CQB-ready carbine engineered for rapid deployment, low recoil, and harsh field environments.</p>
+              <span class="platform-cal">7.62×51 NATO</span>
+            </div>
+            <div class="platform-card" data-category="sniper">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M12 46h32l8-6h88l6 4h82v4h-82l-5 5h-26l-3 12h-14l2-12H78l-5 14H62l4-14H52l-8 8H12V46z" fill="rgba(255,255,255,0.9)"/>
+                  <rect x="64" y="26" width="66" height="8" rx="3" fill="#00C2FF"/>
+                  <path d="M174 48l12 22M174 48l-10 22" stroke="#00C2FF" stroke-width="2.5" stroke-linecap="round"/>
+                  <rect x="228" y="43" width="18" height="6" rx="1.5" fill="#00C2FF"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Sniper Rifle</span>
+              <h4>AX-338 Saber</h4>
+              <p>Long-range bolt-action precision sniper system built for extreme sub-MOA accuracy beyond 1,200 meters.</p>
+              <span class="platform-cal">.338 Lapua</span>
+            </div>
+            <div class="platform-card" data-category="sniper">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M18 46h30l8-6h82l6 4h74v4h-74l-5 5h-24l-2 11h-13l2-11H82l-5 13H66l4-13H56l-8 7H18V46z" fill="rgba(255,255,255,0.9)"/>
+                  <rect x="68" y="28" width="58" height="7" rx="3" fill="#00C2FF"/>
+                  <path d="M168 48l10 20M168 48l-9 20" stroke="#00C2FF" stroke-width="2.5" stroke-linecap="round"/>
+                  <rect x="218" y="43" width="16" height="6" rx="1.5" fill="#00C2FF"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Sniper Rifle</span>
+              <h4>AX-308 Viper</h4>
+              <p>Tactical anti-personnel sniper rifle featuring adjustable chassis ergonomics and match-grade barrel.</p>
+              <span class="platform-cal">.308 Winchester</span>
+            </div>
+            <div class="platform-card" data-category="precision">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M18 45h28l8-6h88l6 4h68v5h-68l-4 5h-22l-4 15h-12l3-15H84l-5 15H68l4-15H54l-8 7H18V45z" fill="rgba(255,255,255,0.9)"/>
+                  <rect x="68" y="29" width="54" height="7" rx="2.5" fill="#00C2FF"/>
+                  <rect x="216" y="43" width="18" height="5" rx="1.5" fill="#00C2FF"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Precision / DMR</span>
+              <h4>AX-72 DMR</h4>
+              <p>Semi-automatic designated marksman rifle bridging squad-level firepower and long-range precision.</p>
+              <span class="platform-cal">7.62×51 NATO</span>
+            </div>
+            <div class="platform-card" data-category="smg">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M46 44h22l6-6h68l6 5h32v6h-32l-4 5h-12l-3 22h-11l3-22H98l-5 16H82l4-16H74l-6 6H46V44z" fill="rgba(255,255,255,0.9)"/>
+                  <rect x="92" y="31" width="26" height="6" rx="2" fill="#00C2FF"/>
+                  <rect x="180" y="42" width="26" height="8" rx="2" fill="#00C2FF"/>
+                </svg>
+              </div>
+              <span class="platform-cat">SMG</span>
+              <h4>AX-9 SMG</h4>
+              <p>High-maneuverability submachine gun designed for counter-terror, VIP protection, and urban operations.</p>
+              <span class="platform-cal">9×19 Parabellum</span>
+            </div>
+            <div class="platform-card" data-category="handgun">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <path d="M88 30h84c4 0 6 2 6 6v10H124l-8 30H94l10-30H88V30z" fill="rgba(255,255,255,0.92)"/>
+                  <rect x="92" y="33" width="76" height="5" rx="1.5" fill="#00C2FF"/>
+                  <rect x="122" y="46" width="18" height="10" rx="3" stroke="#00C2FF" stroke-width="2"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Handgun</span>
+              <h4>AX-9 Service Pistol</h4>
+              <p>Striker-fired tactical sidearm with rugged polymer frame, optic-ready slide, and high-capacity magazine.</p>
+              <span class="platform-cal">9×19 Parabellum</span>
+            </div>
+            <div class="platform-card" data-category="precision">
+              <div class="platform-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 90" fill="none">
+                  <circle cx="130" cy="45" r="28" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+                  <circle cx="130" cy="45" r="18" stroke="#00C2FF" stroke-width="1.8" stroke-dasharray="4 3"/>
+                  <circle cx="130" cy="45" r="5" fill="#00C2FF"/>
+                  <path d="M130 10v14M130 66v14M95 45h14M151 45h14" stroke="rgba(255,255,255,0.85)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="platform-cat">Counter-UAS</span>
+              <h4>Tactical Defence Systems</h4>
+              <p>Passive acoustic-first detection and precision tactical systems aligned for modern defence readiness.</p>
+              <span class="platform-cal">Defence Spec</span>
+            </div>
+          </div>
+
+          <!-- Ammunition & Calibres Strip -->
+          <div class="ammo-bar">
+            <div class="ammo-info">
+              <span class="ammo-label">AMMUNITION &amp; CALIBRE COMPATIBILITY</span>
+              <div class="ammo-pills">
+                <span>5.56×45 NATO</span>
+                <span>7.62×51 NATO</span>
+                <span>.338 Lapua</span>
+                <span>.308 Winchester</span>
+                <span>9×19 Parabellum</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary" data-preselect="Defence - Gun Manufacturing">Request Procurement Brief</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Aeronyx -->
+    <section class="section section-navy" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="section-tag tag-light">About AERONYX</span>
+          <h2 class="section-title text-white">Engineered for Precision. Built for the Future.</h2>
+          <p class="about-text">
+            AERONYX operates at the intersection of sustainable energy and strategic aerospace. From powering industrial growth through clean solar infrastructure to commanding the skies with executive charters, cargo aviation, and sovereign defense manufacturing, every vertical is driven by uncompromising engineering standards.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h4>Clean Energy Scale</h4>
+            <p>High-efficiency solar panel infrastructure built for decades of reliable output.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h4>Executive Aviation</h4>
+            <p>Private Hawker 800XP charter services with bespoke routing and safety.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h4>Strategic Logistics</h4>
+            <p>Agile air cargo airlines engineered for mission-critical supply chains.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">04</div>
+            <h4>Defense Excellence</h4>
+            <p>Precision gun manufacturing aligned with modern defense readiness.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-ice" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Partner With AERONYX</h2>
+          <p class="section-subtitle">
+            Whether you are booking the Hawker 800XP, planning a solar panel installation, or exploring cargo and defense partnerships, our team is ready 24/7.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-mini">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <div>
+                <span>Email Desk</span>
+                <strong>contact@aeronyx.com</strong>
+              </div>
+            </div>
+            <div class="contact-mini">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <span>Operations</span>
+                <strong>India &amp; International</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" name="email" placeholder="name@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="division">Select Division / Service</label>
+            <select id="division" name="division" required>
+              <option value="Aeronyx Infra - Solar Panels">Aeronyx Infra — Solar Panel Solutions</option>
+              <option value="Aero - Hawker 800XP Charter">Aero — Hawker 800XP Private Charter</option>
+              <option value="Aero - Cargo Airlines">Aero — Cargo Airlines</option>
+              <option value="Defence - Gun Manufacturing">Defence — Gun Manufacturing</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project or Charter Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share your requirements, route, or project scope..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-aeronyx.jpg" alt="AERONYX Logo" class="footer-logo" />
+        <p>Beyond Flight. Beyond Limits. Uniting clean solar infrastructure with aerospace &amp; defense excellence.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aeronyx Infra</h4>
+        <a href="#infra">Solar Panel Solutions</a>
+        <a href="#infra">Utility-Scale Farms</a>
+        <a href="#infra">Commercial Rooftop</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aero Defense</h4>
+        <a href="#charter">Charter Service (Hawker 800XP)</a>
+        <a href="#cargo">Cargo Airlines</a>
+        <a href="#defence">Gun Manufacturing</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About AERONYX</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> AERONYX. All rights reserved.</p>
+      <p>White &amp; Blue Corporate Edition</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
